@@ -1,0 +1,44 @@
+﻿# MF DataProof - Evaluation License
+
+Copyright (c) Alberto Ambroj. All rights reserved.
+
+This package is provided only for technical evaluation, demonstration and pre-sales validation.
+
+## Permitted use
+
+You may use this evaluation package to:
+
+- Install MF DataProof in a test environment.
+- Run the included demo.
+- Analyze the included example files.
+- Generate sample conversion and reconciliation reports.
+- Assess whether MF DataProof is suitable for a commercial project.
+
+## Not permitted
+
+You may not:
+
+- Use this evaluation package for production workloads.
+- Use it in a real migration project without a commercial license.
+- Reverse engineer, decompile, disassemble or attempt to extract the source code.
+- Modify, resell, sublicense, rent or redistribute the software as your own.
+- Remove product names, notices, watermarks or attribution.
+- Publish benchmarks, derived products or competing tools based on this package without written permission.
+
+## Source code
+
+The source code is not included in this public evaluation package.
+
+## Commercial license
+
+A commercial license is required for production use, customer projects, consulting delivery, integration into migration factories, bank modernization projects, insurance modernization projects, public sector migrations or any paid engagement.
+
+## No warranty
+
+This evaluation package is provided "as is", without warranty of any kind.
+
+## Contact
+
+Created by Alberto Ambroj.
+
+Business contact: aambroj@yahoo.es

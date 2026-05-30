@@ -1,0 +1,10 @@
+﻿*.zip
+*.exe
+*.dll
+*.pyd
+*.sha256
+dist/
+build/
+bin/
+__pycache__/
+*.pyc
